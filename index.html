@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KEDAI EBOOK ANDA - pelbagai ebook digital untuk pilihan anda.">
+  <meta name="theme-color" content="#17243a">
+  <title>KEDAI EBOOK ANDA</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="topline">KEDAI EBOOK ANDA · MUAT TURUN PRODUK DIGITAL</div>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">EA</span><span><b>KEDAI EBOOK ANDA</b><small>Koleksi ilmu dalam satu tempat</small></span></a>
+    <button class="cart-button" id="open-cart" aria-label="Buka troli">Troli <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">KEDAI EBOOK DIGITAL</span>
+        <h1>Ilmu pilihan,<br><em>di hujung jari.</em></h1>
+        <p>Terokai koleksi ebook digital kami. Pilih produk, masukkan ke troli dan buat bayaran secara dalam talian dengan mudah.</p>
+        <a class="primary-link" href="#produk">LIHAT PRODUK <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="book book-back"></div><div class="book book-front"><span>ILMU<br>UNTUK<br>ANDA</span></div><div class="spark">✦</div></div>
+    </section>
+
+    <section class="catalog" id="produk">
+      <div class="section-heading"><div><span class="eyebrow">PILIHAN UNTUK ANDA</span><h2>Produk pilihan</h2></div><p id="product-total">6 produk</p></div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="trust-row">
+      <div><span>✓</span><b>Bayaran dalam talian</b><small>Melalui ToyyibPay</small></div>
+      <div><span>↗</span><b>Produk digital</b><small>Akses selepas pengesahan</small></div>
+      <div><span>♡</span><b>Urus niaga mudah</b><small>Pilih dan bayar terus</small></div>
+    </section>
+  </main>
+
+  <footer><b>KEDAI EBOOK ANDA</b><span>© <span id="year"></span> Hak cipta terpelihara.</span><small>Produk digital. Sila semak butiran produk sebelum membuat bayaran.</small></footer>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Troli belian" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">PESANAN ANDA</span><h2>Troli belian</h2></div><button id="close-cart" class="icon-button" aria-label="Tutup">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Troli anda masih kosong.</p></div>
+    <div class="cart-bottom">
+      <div class="total-line"><span>Jumlah bayaran</span><strong id="cart-total">RM0.00</strong></div>
+      <button id="checkout" class="checkout-button" disabled>TERUSKAN KE BAYARAN</button>
+      <small>Bayaran diproses dengan selamat melalui ToyyibPay.</small>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkout-modal">
+    <section class="checkout-modal">
+      <button class="icon-button modal-close" id="close-checkout" aria-label="Tutup">×</button>
+      <span class="eyebrow">LANGKAH TERAKHIR</span><h2>Maklumat pembeli</h2>
+      <p>Isi maklumat untuk menjana pautan pembayaran ToyyibPay.</p>
+      <form id="checkout-form">
+        <label>Nama penuh<input name="name" autocomplete="name" required maxlength="80" placeholder="Nama anda"></label>
+        <label>Alamat e-mel<input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="nama@email.com"></label>
+        <label>Nombor telefon<input name="phone" type="tel" autocomplete="tel" required maxlength="20" placeholder="Contoh: 0123456789"></label>
+        <button class="checkout-button" id="pay-button" type="submit">JANA BAYARAN</button>
+        <p class="form-note" id="form-note">Anda akan dibawa ke halaman pembayaran ToyyibPay.</p>
+      </form>
+    </section>
+  </div>
+  <script src="/products.js"></script>
+  <script src="/store.js"></script>
+</body>
+</html>
