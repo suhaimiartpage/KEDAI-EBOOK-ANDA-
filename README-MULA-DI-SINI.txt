@@ -34,7 +34,18 @@ LANGKAH 2 — CLOUDflare PAGES
    SITE_URL = URL kedai, contoh https://nama-kedai.pages.dev
 7. Redeploy selepas menambah/mengubah variables.
 
-PRODUK YANG TELAH DIMASUKKAN\nEnam ebook awal sudah dimasukkan dan setiap satu berharga RM10.00.\nGambar produk berada dalam assets/products/.\n\nLANGKAH 3 — TAMBAH / UBAH PRODUK
+PRODUK YANG TELAH DIMASUKKAN
+Enam ebook (ebook-01 hingga ebook-06) dan satu produk game (game-01: Jom Belajar English, 20 game kanak-kanak). Setiap satu berharga RM10.00.
+Gambar produk berada dalam assets/products/.
+
+PENGHANTARAN GAME (game-01)
+- Game berada di alamat rahsia: /games/jbe-7d8cf7e1c08364299aef/
+  Contoh: https://nama-kedai.pages.dev/games/jbe-7d8cf7e1c08364299aef/
+- JANGAN letak alamat ini di laman kedai, Telegram awam atau media sosial.
+- Selepas pembeli membayar, SEMAK transaksi di akaun ToyyibPay dahulu, kemudian hantar alamat ini kepada pembeli melalui e-mel, WhatsApp atau Telegram peribadi.
+- Sesiapa yang ada alamat ini boleh membuka game. Jika alamat tersebar, tukar nama folder games/jbe-7d8cf7e1c08364299aef kepada nama rawak baharu dan berikan alamat baharu kepada pembeli sah.
+
+LANGKAH 3 — TAMBAH / UBAH PRODUK
 Edit products.js:
 {id:"ebook-07",name:"Nama ebook",description:"Penerangan",price:10.00,image:"/assets/products/ebook-07.jpg",badge:"EBOOK"}
 
