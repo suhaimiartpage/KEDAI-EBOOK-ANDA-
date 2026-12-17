@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jom Belajar English: 20 game kanak-kanak</title>
+<meta name="claude:search" content="Koleksi 20 game interaktif untuk kanak-kanak 5 hingga 11 tahun belajar bahasa Inggeris: huruf, fonik, warna, nombor, haiwan, makanan, ejaan, ayat, tatabahasa dan bacaan. Pemain mengetik jawapan, mendengar sebutan dan mengumpul bintang. Rupa ceria dengan jubin berwarna terang, gambar besar dan butang mesra kanak-kanak, seperti aplikasi kuiz dan permainan pendidikan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8e7,#141a33);--ink:light-dark(#1d2350,#f4f1ff);--card:light-dark(#ffffff,#212a4f);--line:light-dark(#efe3c2,#323d6b);--sky:#2b59c3;--sun:#ffcf33;--coral:#ff5d5d;--ok:#1fae74;--soft:light-dark(#5b6290,#b9bfe6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Fredoka",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
+header{background:var(--sky);color:#fff;padding:18px max(16px,calc(50% - 600px)) 26px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-60px;top:-80px;width:260px;height:260px;border-radius:50%;background:var(--sun);opacity:.95}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1;flex-wrap:wrap}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:14px 0 6px;font-weight:700;position:relative;z-index:1}
+.sub{margin:0;max-width:620px;position:relative;z-index:1;color:#e3eaff}
+.logo{font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.logo b{background:var(--sun);color:#1d2350;border-radius:12px;padding:2px 10px}
+.pill{background:#ffffff26;border:0;border-radius:999px;padding:8px 16px;min-height:44px;color:#fff;font-weight:600;position:relative;z-index:1}
+.total{font-weight:600;background:#1d2350;color:var(--sun);border-radius:999px;padding:8px 16px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}
+.filters button{border:0;border-radius:999px;padding:8px 16px;min-height:44px;background:#ffffff22;color:#fff;font-weight:600}
+.filters button[aria-pressed=true]{background:var(--sun);color:#1d2350}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.tile{border:0;border-radius:24px;padding:18px 16px 16px;text-align:left;color:#1d2350;display:flex;flex-direction:column;gap:2px;min-height:190px;box-shadow:0 6px 0 #0002;transition:transform .15s}
+.tile:hover{transform:translateY(-4px) rotate(-1deg)}
+.tile .em{font-size:54px;line-height:1.1}
+.tile h3{margin:6px 0 0;font-size:20px;line-height:1.15}
+.tile p{margin:0;font-size:14px;opacity:.85}
+.tile .meta{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+.tile .age{background:#ffffffaa;border-radius:999px;padding:2px 10px}
+.tile .st{letter-spacing:1px;color:#1d2350}
+.note{margin:28px 0 0;color:var(--soft);font-size:14px;text-align:center}
+#play{display:none;max-width:780px;margin:0 auto;padding:16px 16px 48px}
+body.playing #home,body.playing header{display:none}
+body.playing #play{display:block}
+.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar h2{flex:1;margin:0;font-size:22px}
+.back{border:0;background:var(--sky);color:#fff;border-radius:999px;padding:8px 16px;min-height:44px;font-weight:600}
+.score{font-weight:700;background:var(--sun);color:#1d2350;border-radius:999px;padding:6px 14px}
+.prog{height:14px;border-radius:999px;background:var(--line);margin:14px 0 18px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--ok);border-radius:999px;transition:width .3s}
+.stage{background:var(--card);border-radius:28px;padding:22px 18px;box-shadow:0 8px 0 var(--line);text-align:center}
+.big{font-size:clamp(84px,20vw,130px);line-height:1.1}
+.letter,.num{font-weight:700;color:var(--sky)}
+.q{font-size:24px;font-weight:600;margin:6px 0}
+.bm{color:var(--soft);margin:0;font-size:16px}
+.word{font-size:44px;font-weight:700;color:var(--coral);line-height:1.2}
+.count{font-size:clamp(34px,8vw,48px);max-width:420px;margin:0 auto;line-height:1.3;word-break:break-all}
+.dot{display:inline-block;width:64px;height:64px;border-radius:50%;border:3px solid #0003}
+.big-dot{width:130px;height:130px}
+.say{border:0;background:var(--sun);color:#1d2350;border-radius:999px;padding:8px 18px;min-height:44px;font-weight:600;margin:6px 0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.opt{border:3px solid var(--line);background:var(--bg);border-radius:20px;min-height:76px;font-size:26px;font-weight:600;padding:8px;transition:transform .1s}
+.opt:hover:not(:disabled){transform:scale(1.03);border-color:var(--sky)}
+.opts.emo .opt{font-size:52px}
+.opts.shape svg{width:76px;height:76px}
+.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.no{background:var(--coral);border-color:var(--coral);color:#fff;opacity:.6;animation:shake .35s}
+.opt:disabled{cursor:default}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.fb{min-height:32px;font-size:20px;font-weight:600;margin-top:8px}
+.fb.good{color:var(--ok)}.fb.bad{color:var(--coral)}
+.story{text-align:left;background:var(--bg);border-radius:18px;padding:14px 18px;margin-bottom:10px}
+.story h3{margin:0 0 4px;color:var(--sky)}
+.story p{margin:0;font-size:17px;line-height:1.6}
+.sent{font-size:24px;line-height:1.5}
+.blank{color:var(--coral);letter-spacing:2px}
+.slots,.pool{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;min-height:64px;padding:10px;border-radius:18px}
+.slots{border:3px dashed var(--line);margin:14px 0 10px}
+.chip{border:3px solid var(--line);background:var(--bg);border-radius:14px;min-width:52px;min-height:52px;padding:4px 12px;font-size:24px;font-weight:600}
+.slots .chip{background:var(--sky);border-color:var(--sky);color:#fff}
+.slots.no{animation:shake .35s;border-color:var(--coral)}
+.slots.ok{border-color:var(--ok);border-style:solid}
+.small{border:0;background:var(--line);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:600}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.card{aspect-ratio:1;border:0;border-radius:18px;background:var(--sky);color:#fff;font-size:clamp(18px,4.5vw,26px);font-weight:600;padding:4px;overflow-wrap:anywhere}
+.card.up{background:var(--bg);color:var(--ink);border:3px solid var(--line)}
+.card.em{font-size:clamp(36px,9vw,54px)}
+.card.got{background:var(--ok);color:#fff;border:0}
+.card.back::before{content:"?";font-size:36px;color:var(--sun)}
+.end .stars{font-size:64px;color:var(--sun);letter-spacing:6px;text-shadow:0 4px 0 #0002}
+.end .stars span{display:inline-block;animation:pop .5s both}
+.end .stars span:nth-child(2){animation-delay:.2s}.end .stars span:nth-child(3){animation-delay:.4s}
+.end .stars .off{color:var(--line);text-shadow:none}
+@keyframes pop{from{transform:scale(0)}70%{transform:scale(1.3)}}
+.end h3{font-size:34px;margin:4px 0}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.row button{border:0;border-radius:999px;padding:12px 22px;min-height:48px;font-weight:700;font-size:18px}
+.go{background:var(--ok);color:#fff}.alt{background:var(--line)}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{min-height:170px;padding:14px 12px;border-radius:20px}.tile .em{font-size:42px}.tile h3{font-size:17px}.tile p{font-size:13px}.opt{font-size:22px;min-height:68px}.q{font-size:20px}.word{font-size:36px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <div class="logo"><b>ABC</b> Jom Belajar English</div>
+    <div class="hrow"><span class="total" id="total">★ 0 / 60</span><button class="pill" id="snd" aria-pressed="true">🔊 Bunyi: ON</button></div>
+  </div>
+  <h1>20 game belajar bahasa Inggeris</h1>
+  <p class="sub">Untuk kanak-kanak 5 hingga 11 tahun. Pilih satu game, dengar sebutan, jawab soalan dan kumpul bintang.</p>
+  <div class="filters" id="filters">
+    <button data-f="all" aria-pressed="true">Semua</button>
+    <button data-f="1" aria-pressed="false">Tahap 1 · 5–6 tahun</button>
+    <button data-f="2" aria-pressed="false">Tahap 2 · 7–8 tahun</button>
+    <button data-f="3" aria-pressed="false">Tahap 3 · 9–11 tahun</button>
+  </div>
+</header>
+<main id="home">
+  <div class="grid" id="grid"></div>
+  <p class="note">Bintang terbaik disimpan dalam pelayar ini. Sebutan menggunakan suara bahasa Inggeris peranti anda.</p>
+</main>
+<section id="play">
+  <div class="bar"><button class="back" id="back">← Menu</button><h2 id="gt"></h2><span class="score" id="sc">★ 0</span></div>
+  <div class="prog"><i id="pg"></i></div>
+  <div class="stage" id="stage"></div>
+</section>
+<script>
+{
+const $=i=>document.getElementById(i);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=(a,n)=>shuffle(a).slice(0,n);
+const rnd=a=>a[Math.random()*a.length|0];
+const L=s=>s.split(',').map(x=>{const[w,e,m]=x.split('|');return{w,e,m}});
+const others=(pool,ans,n=3)=>pick([...new Set(pool)].filter(x=>x!==ans),n);
+const mk=(ans,ds)=>shuffle([ans,...ds]).map(v=>({h:v,v}));
+
+/* ---------- data ---------- */
+const ANIMALS=L("cat|🐱|kucing,dog|🐶|anjing,cow|🐮|lembu,horse|🐴|kuda,sheep|🐑|biri-biri,duck|🦆|itik,chicken|🐔|ayam,elephant|🐘|gajah,monkey|🐒|monyet,tiger|🐯|harimau,lion|🦁|singa,bear|🐻|beruang,frog|🐸|katak,rabbit|🐰|arnab,fish|🐟|ikan,bird|🐦|burung,snake|🐍|ular,giraffe|🦒|zirafah,zebra|🦓|kuda belang,penguin|🐧|penguin,owl|🦉|burung hantu,turtle|🐢|penyu,butterfly|🦋|rama-rama,bee|🐝|lebah,crocodile|🐊|buaya,goat|🐐|kambing");
+const FOOD=L("apple|🍎|epal,banana|🍌|pisang,grapes|🍇|anggur,orange|🍊|oren,watermelon|🍉|tembikai,strawberry|🍓|strawberi,pineapple|🍍|nanas,mango|🥭|mangga,carrot|🥕|lobak merah,corn|🌽|jagung,bread|🍞|roti,rice|🍚|nasi,egg|🥚|telur,milk|🥛|susu,cake|🍰|kek,cheese|🧀|keju,coconut|🥥|kelapa,tomato|🍅|tomato,ice cream|🍦|ais krim,noodles|🍜|mi,cookie|🍪|biskut,honey|🍯|madu");
+const BODY=L("eye|👁️|mata,ear|👂|telinga,nose|👃|hidung,mouth|👄|mulut,hand|✋|tangan,foot|🦶|tapak kaki,leg|🦵|kaki,tooth|🦷|gigi,arm|💪|lengan,tongue|👅|lidah,brain|🧠|otak,finger|☝️|jari,bone|🦴|tulang");
+const ACTIONS=L("run|🏃|berlari,swim|🏊|berenang,sleep|😴|tidur,read|📖|membaca,write|✍️|menulis,sing|🎤|menyanyi,dance|💃|menari,cook|🧑‍🍳|memasak,drink|🥤|minum,eat|😋|makan,cry|😢|menangis,laugh|😂|ketawa,climb|🧗|memanjat,ride a bike|🚴|menunggang basikal,paint|🎨|melukis,drive|🚗|memandu,walk|🚶|berjalan,think|🤔|berfikir,wave|👋|melambai,clap|👏|bertepuk tangan");
+const COLOURS=L("red|#e53935|merah,blue|#1e63e9|biru,green|#2e9e44|hijau,yellow|#ffd600|kuning,orange|#ff8a00|oren,purple|#8e44ad|ungu,pink|#ff7eb6|merah jambu,brown|#8d5524|coklat,black|#111111|hitam,white|#ffffff|putih,grey|#9e9e9e|kelabu");
+const NUM=",one,two,three,four,five,six,seven,eight,nine,ten,eleven,twelve,thirteen,fourteen,fifteen,sixteen,seventeen,eighteen,nineteen,twenty".split(',');
+const NUM_MS=",satu,dua,tiga,empat,lima,enam,tujuh,lapan,sembilan,sepuluh,sebelas,dua belas,tiga belas,empat belas,lima belas,enam belas,tujuh belas,lapan belas,sembilan belas,dua puluh".split(',');
+const ABCW=L("A|apple|🍎,B|ball|⚽,C|cat|🐱,D|dog|🐶,E|egg|🥚,F|fish|🐟,G|grapes|🍇,H|hat|🎩,I|igloo|🛖,J|juice|🧃,K|kite|🪁,L|lion|🦁,M|moon|🌙,N|nose|👃,O|octopus|🐙,P|pig|🐷,Q|queen|👸,R|rabbit|🐰,S|sun|☀️,T|tree|🌳,U|umbrella|☂️,V|van|🚐,W|watch|⌚,Y|yo-yo|🪀,Z|zebra|🦓");
+const OPP="big|small|besar|kecil,hot|cold|panas|sejuk,happy|sad|gembira|sedih,up|down|atas|bawah,fast|slow|laju|perlahan,tall|short|tinggi|rendah,open|close|buka|tutup,day|night|siang|malam,old|new|lama|baru,full|empty|penuh|kosong,wet|dry|basah|kering,light|dark|terang|gelap,loud|quiet|bising|senyap,hard|soft|keras|lembut,clean|dirty|bersih|kotor,early|late|awal|lewat,push|pull|tolak|tarik,strong|weak|kuat|lemah,thick|thin|tebal|nipis,near|far|dekat|jauh,inside|outside|dalam|luar,rich|poor|kaya|miskin".split(',').map(x=>x.split('|'));
+const PLURAL="cat|cats|🐱|cates,caties,cat;box|boxes|📦|boxs,boxies,boxen;baby|babies|👶|babys,babyes,babis;child|children|🧒|childs,childes,childrens;mouse|mice|🐭|mouses,mices,mousies;foot|feet|🦶|foots,feets,footes;tooth|teeth|🦷|tooths,teeths,toothes;man|men|👨|mans,mens,manes;woman|women|👩|womans,womens,womanes;leaf|leaves|🍃|leafs,leafes,leavs;bus|buses|🚌|buss,busies,bussies;dish|dishes|🍽️|dishs,dishies,dishses;tomato|tomatoes|🍅|tomatos,tomatoies,tomatoe;sheep|sheep|🐑|sheeps,sheepes,sheepies;toy|toys|🧸|toies,toyes,toyz;city|cities|🏙️|citys,cityes,citis;goose|geese|🪿|gooses,geeses,goosies;watch|watches|⌚|watchs,watchies,watchess;wolf|wolves|🐺|wolfs,wolfes,wolvs".split(';').map(x=>{const[s,p,e,d]=x.split('|');return{s,p,e,d:d.split(',')}});
+const RHYME="cat-hat,dog-frog,sun-run,bee-tree,cake-snake,star-car,moon-spoon,bear-chair,mouse-house,fish-dish,goat-boat,king-ring,bed-red,pen-hen,kite-white,rain-train,bug-mug,fox-box,ball-wall,book-cook,sock-clock,bell-shell,pig-wig".split(',').map(x=>x.split('-'));
+const DAYS=L("Monday|Isnin,Tuesday|Selasa,Wednesday|Rabu,Thursday|Khamis,Friday|Jumaat,Saturday|Sabtu,Sunday|Ahad").map(x=>({w:x.w,m:x.e}));
+const MONTHS=L("January|Januari,February|Februari,March|Mac,April|April,May|Mei,June|Jun,July|Julai,August|Ogos,September|September,October|Oktober,November|November,December|Disember").map(x=>({w:x.w,m:x.e}));
+const SENTENCES=[["I like to eat apples.","Saya suka makan epal."],["The cat is sleeping.","Kucing itu sedang tidur."],["My mother cooks rice.","Ibu saya memasak nasi."],["We go to school by bus.","Kami pergi ke sekolah dengan bas."],["She has a red bag.","Dia ada beg merah."],["The sun is very hot.","Matahari sangat panas."],["Can you help me?","Bolehkah awak tolong saya?"],["He plays football every day.","Dia bermain bola sepak setiap hari."],["This is my new book.","Ini buku baharu saya."],["Birds can fly high.","Burung boleh terbang tinggi."],["I brush my teeth every morning.","Saya memberus gigi setiap pagi."],["They are reading in the library.","Mereka sedang membaca di perpustakaan."],["Please close the door.","Tolong tutup pintu."],["My brother is taller than me.","Abang saya lebih tinggi daripada saya."],["We eat breakfast at seven o'clock.","Kami makan sarapan pada pukul tujuh."]];
+const PAST="go|went|Yesterday, I ___ to the park.|goed,going,goes;eat|ate|Last night, we ___ fried rice.|eated,eating,eats;play|played|Yesterday, Ali ___ football.|plaied,playing,plays;see|saw|I ___ a big elephant at the zoo last week.|seed,seeing,sees;run|ran|The dog ___ very fast yesterday.|runned,running,runs;swim|swam|We ___ in the sea last holiday.|swimmed,swimming,swims;write|wrote|Aina ___ a letter to her grandma yesterday.|writed,writing,writes;buy|bought|Mum ___ some apples this morning.|buyed,buying,buys;jump|jumped|Just now, the frog ___ into the pond.|jumpt,jumping,jumps;drink|drank|He ___ a glass of milk last night.|drinked,drinking,drinks;come|came|My cousins ___ to my house last Sunday.|comed,coming,comes;sing|sang|The children ___ a song yesterday.|singed,singing,sings;sit|sat|The cat ___ on the mat yesterday.|sitted,sitting,sits;make|made|Dad ___ a kite for me last weekend.|maked,making,makes;cry|cried|The baby ___ loudly last night.|cryed,crying,cries;study|studied|I ___ English last night.|studyed,studying,studies;stop|stopped|The bus ___ at the station an hour ago.|stoped,stopping,stops;take|took|She ___ many photos yesterday.|taked,taking,takes".split(';').map(x=>{const[b,p,s,d]=x.split('|');return{b,p,s,d:d.split(',')}});
+const GRAMMAR=[
+ ["I ___ a student.",["am","is","are"],"am","Guna \"am\" untuk I."],
+ ["She ___ my sister.",["am","is","are"],"is","Guna \"is\" untuk he, she, it."],
+ ["They ___ playing in the garden.",["am","is","are"],"are","Guna \"are\" untuk we, you, they."],
+ ["We ___ happy today.",["am","is","are"],"are","Guna \"are\" untuk we, you, they."],
+ ["It ___ a sunny day.",["am","is","are"],"is","Guna \"is\" untuk he, she, it."],
+ ["Ali and Abu ___ best friends.",["am","is","are"],"are","Dua orang atau lebih guna \"are\"."],
+ ["I have ___ apple.",["a","an"],"an","Perkataan bermula dengan bunyi vokal (a, e, i, o, u) guna \"an\"."],
+ ["She has ___ cat.",["a","an"],"a","Perkataan bermula dengan konsonan guna \"a\"."],
+ ["There is ___ umbrella in the car.",["a","an"],"an","Umbrella bermula dengan vokal, jadi guna \"an\"."],
+ ["I saw ___ elephant at the zoo.",["a","an"],"an","Elephant bermula dengan vokal, jadi guna \"an\"."],
+ ["He ___ two brothers.",["has","have"],"has","Guna \"has\" untuk he, she, it."],
+ ["They ___ a big house.",["has","have"],"have","Guna \"have\" untuk I, we, you, they."],
+ ["The cat is ___ the box. (di dalam)",["in","on","under"],"in","in = di dalam"],
+ ["The book is ___ the table. (di atas)",["in","on","under"],"on","on = di atas"],
+ ["The ball is ___ the chair. (di bawah)",["in","on","under"],"under","under = di bawah"],
+ ["My father ___ to work every day.",["go","goes","going"],"goes","He/she/it + kata kerja tambah -s/-es."],
+ ["Birds ___ in the sky.",["fly","flies","flying"],"fly","Subjek jamak (birds) guna kata kerja asal."],
+ ["There ___ three cats on the roof.",["is","are"],"are","Lebih daripada satu guna \"are\"."]
+];
+const STORIES=[
+ {t:"Sara's Cat",x:"Sara has a small cat. Its name is Tom. Tom is white and fluffy. Every morning, Tom drinks milk. In the afternoon, Tom sleeps under the table.",q:[["What is the cat's name?","Tom","Sara,Tim,Ben"],["What colour is Tom?","white","black,brown,orange"],["What does Tom drink every morning?","milk","water,juice,tea"],["Where does Tom sleep in the afternoon?","under the table","on the bed,in a box,on the roof"]]},
+ {t:"A Day at the Beach",x:"On Saturday, Adam and his family went to the beach. The sky was blue and the sun was bright. Adam built a big sandcastle. His sister Mia collected shells. At four o'clock, they ate sandwiches and drank coconut water. Then, they went home happily.",q:[["When did they go to the beach?","on Saturday","on Sunday,on Monday,on Friday"],["What did Adam build?","a sandcastle","a boat,a kite,a house"],["What did Mia collect?","shells","stones,flowers,leaves"],["What did they drink?","coconut water","orange juice,milk,tea"]]},
+ {t:"The Little Seed",x:"Ravi planted a little seed in a pot. He watered it every day and put it near the window. After one week, a small green shoot came out. After a month, it grew into a beautiful sunflower. Ravi was very proud.",q:[["Where did Ravi put the pot?","near the window","under the bed,in the kitchen,outside the gate"],["What came out after one week?","a small green shoot","a flower,a fruit,a bee"],["What did the seed grow into?","a sunflower","a rose,a tree,a mango"],["How did Ravi feel?","proud","sad,angry,scared"]]},
+ {t:"The Lost Puppy",x:"One rainy evening, Mei Ling heard a sound outside her house. She opened the door and saw a wet, hungry puppy. She dried it with a towel and gave it some food. The next day, she put up posters around her neighbourhood. Two days later, the owner, Mr. Tan, came to take the puppy home. He thanked Mei Ling and gave her a box of chocolates.",q:[["What was the weather like that evening?","rainy","sunny,windy,snowy"],["How did Mei Ling dry the puppy?","with a towel","with a fan,in the sun,with a blanket"],["Who was the puppy's owner?","Mr. Tan","Mei Ling,Mr. Lee,Mrs. Tan"],["Which word best describes Mei Ling?","kind","lazy,rude,greedy"],["What did Mr. Tan give Mei Ling?","a box of chocolates","a puppy,some flowers,a towel"]]},
+ {t:"Sports Day",x:"Our school held its Sports Day last Friday. There were four teams: Red, Blue, Green and Yellow. Aiman was in the Blue team. He ran in the 100-metre race and came second. His best friend, Daniel, from the Red team, won the race. In the end, the Green team became the champion.",q:[["When was Sports Day?","last Friday","last Monday,last Sunday,next Friday"],["Which team was Aiman in?","Blue","Red,Green,Yellow"],["Who won the 100-metre race?","Daniel","Aiman,the Green team,the teacher"],["What position did Aiman get?","second","first,third,last"],["Which team became the champion?","Green","Blue,Red,Yellow"]]}
+];
+const star=(n,cx=50,cy=50,R=44,r=19)=>Array.from({length:n*2},(_,i)=>{const a=Math.PI*i/n-Math.PI/2,d=i%2?r:R;return`${(cx+d*Math.cos(a)).toFixed(1)},${(cy+d*Math.sin(a)).toFixed(1)}`}).join(' ');
+const poly=n=>Array.from({length:n},(_,i)=>{const a=2*Math.PI*i/n-Math.PI/2;return`${(50+44*Math.cos(a)).toFixed(1)},${(50+44*Math.sin(a)).toFixed(1)}`}).join(' ');
+const SHAPES=[["circle","bulatan",'<circle cx="50" cy="50" r="42"/>'],["square","segi empat sama",'<rect x="12" y="12" width="76" height="76"/>'],["rectangle","segi empat tepat",'<rect x="4" y="26" width="92" height="48"/>'],["triangle","segi tiga",'<polygon points="50,8 94,90 6,90"/>'],["star","bintang",`<polygon points="${star(5)}"/>`],["heart","hati",'<path d="M50 90C12 62 2 38 18 22 32 9 46 16 50 30 54 16 68 9 82 22 98 38 88 62 50 90Z"/>'],["oval","bujur",'<ellipse cx="50" cy="50" rx="46" ry="30"/>'],["diamond","berlian",'<polygon points="50,4 90,50 50,96 10,50"/>'],["pentagon","pentagon",`<polygon points="${poly(5)}"/>`],["hexagon","heksagon",`<polygon points="${poly(6)}"/>`]].map(([w,m,d])=>({w,m,d}));
+const FILLS=["#e53935","#1e63e9","#2e9e44","#ff8a00","#8e44ad","#ff7eb6"];
+const svg=s=>`<svg viewBox="0 0 100 100" aria-label="${s.w}" fill="${rnd(FILLS)}">${s.d}</svg>`;
+const SPELL=[...ANIMALS,...FOOD].filter(x=>/^[a-z]{3,7}$/.test(x.w));
+const SCRAMBLE=[...SPELL,...L("house|🏠|rumah,train|🚂|kereta api,chair|🪑|kerusi,plane|✈️|kapal terbang,book|📖|buku,clock|⏰|jam,star|⭐|bintang,shoe|👟|kasut,bike|🚲|basikal,ship|🚢|kapal")].filter(x=>x.w.length<=6);
+
+/* ---------- question generators ---------- */
+const AZ="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split('');
+const vocabPic=(list,q,s)=>pick(list,10).map(x=>({p:`<div class="big">${x.e}</div><p class="q">${q}</p>`,s,o:mk(x.w,others(list.map(y=>y.w),x.w)),a:x.w,af:`${x.w} = ${x.m}`,sa:x.w}));
+const listenPic=(list,q,s)=>pick(list,10).map(x=>({p:`<p class="q">${q(x.w)}</p>`,s:s(x.w),cls:'emo',o:shuffle([x,...pick(list.filter(y=>y.w!==x.w),3)]).map(y=>({h:y.e,v:y.w})),a:x.w,af:`${x.e} ${x.w} = ${x.m}`,sa:x.w}));
+const G={
+abc(){return pick(AZ,10).map((x,i)=>{const o=mk(x,others(AZ,x));return i%2?{p:`<div class="big letter">${x}</div><p class="q">Find the small letter</p><p class="bm">Cari huruf kecil yang sepadan</p>`,s:`Find the small letter ${x}`,o:o.map(y=>({h:y.v.toLowerCase(),v:y.v})),a:x,af:`${x} ${x.toLowerCase()}`,sa:x}:{p:`<div class="big">👂</div><p class="q">Listen and find the letter</p><p class="bm">Dengar dan cari huruf</p>`,s:`Find the letter, ${x}`,o,a:x,af:`${x} ${x.toLowerCase()}`,sa:x}})},
+phonics(){return pick(ABCW,10).map(x=>({p:`<div class="big">${x.m}</div><p class="q">${x.e} starts with…</p><p class="bm">Huruf pertama perkataan ini?</p>`,s:`${x.e}. What sound does ${x.e} start with?`,o:mk(x.w,others(ABCW.map(y=>y.w),x.w)).map(y=>({h:y.v+y.v.toLowerCase(),v:y.v})),a:x.w,af:`${x.w} is for ${x.e}`,sa:`${x.w} is for ${x.e}`}))},
+colours(){return pick(COLOURS,10).map((x,i)=>i%2?{p:`<span class="dot big-dot" style="background:${x.e}"></span><p class="q">What colour is this?</p>`,s:"What colour is this?",o:mk(x.w,others(COLOURS.map(y=>y.w),x.w)),a:x.w,af:`${x.w} = ${x.m}`,sa:x.w}:{p:`<p class="q">Tap</p><div class="word">${x.w.toUpperCase()}</div>`,s:`Tap ${x.w}`,o:shuffle([x,...pick(COLOURS.filter(y=>y!==x),3)]).map(y=>({h:`<span class="dot" style="background:${y.e}" aria-label="${y.w}"></span>`,v:y.w})),a:x.w,af:`${x.w} = ${x.m}`,sa:x.w})},
+numbers(){const a=pick([1,2,3,4,5,6,7,8,9,10],5),b=pick([11,12,13,14,15,16,17,18,19,20],5);return[...a.map(n=>{const e=rnd(['🍎','⭐','🐤','🎈','🚗','🐟']);return{p:`<div class="count">${e.repeat(n)}</div><p class="q">How many?</p><p class="bm">Berapa banyak?</p>`,s:"How many?",o:mk(NUM[n],others(NUM.slice(1,11),NUM[n])),a:NUM[n],af:`${n} = ${NUM[n]} = ${NUM_MS[n]}`,sa:NUM[n]}}),...b.map(n=>({p:`<div class="big num">${n}</div><p class="q">Which word is this number?</p>`,s:"Which word is this number?",o:mk(NUM[n],others(NUM.slice(11),NUM[n])),a:NUM[n],af:`${n} = ${NUM[n]} = ${NUM_MS[n]}`,sa:NUM[n]}))]},
+animals(){return vocabPic(ANIMALS,"What animal is this?","What animal is this?")},
+food(){return listenPic(FOOD,w=>`Tap the <b>${w}</b>`,w=>`Tap the ${w}`)},
+body(){return listenPic(BODY,w=>`Where is the <b>${w}</b>?`,w=>`Where is the ${w}?`)},
+shapes(){return pick(SHAPES,10).map((x,i)=>i%2?{p:`<div class="big shape">${svg(x).replace('<svg','<svg width="140" height="140"')}</div><p class="q">What shape is this?</p>`,s:"What shape is this?",o:mk(x.w,others(SHAPES.map(y=>y.w),x.w)),a:x.w,af:`${x.w} = ${x.m}`,sa:x.w}:{p:`<p class="q">Which one is a</p><div class="word">${x.w}</div>`,s:`Which one is a ${x.w}?`,cls:'shape',o:shuffle([x,...pick(SHAPES.filter(y=>y!==x),3)]).map(y=>({h:svg(y),v:y.w})),a:x.w,af:`${x.w} = ${x.m}`,sa:x.w})},
+memory:null,
+actions(){return vocabPic(ACTIONS,"What is the action?","What is the action?")},
+missing(){return pick(SPELL,10).map(x=>{const i=Math.random()*x.w.length|0,c=x.w[i],shown=x.w.split('').map((y,j)=>j===i?'<span class="blank">_</span>':y).join(' ');return{p:`<div class="big">${x.e}</div><div class="word" style="letter-spacing:4px">${shown}</div><p class="q">Find the missing letter</p>`,s:x.w,o:mk(c,others("abcdefghijklmnopqrstuvwxyz".split(''),c)),a:c,af:`${x.w} = ${x.m}`,sa:x.w}})},
+scramble(){return pick(SCRAMBLE,10).map(x=>({type:'build',pieces:x.w.split(''),target:x.w,j:'',p:`<div class="big">${x.e}</div><p class="q">Spell the word</p><p class="bm">${x.m}</p>`,s:x.w,af:`${x.w} = ${x.m}`,sa:x.w}))},
+opposites(){return pick(OPP,10).map(r=>{const f=Math.random()<.5,[a,b,am,bm]=f?r:[r[1],r[0],r[3],r[2]];const pool=OPP.filter(y=>y!==r).flat().filter((_,i)=>i%4<2);return{p:`<p class="q">The opposite of</p><div class="word">${a}</div><p class="bm">${am}</p>`,s:`What is the opposite of ${a}?`,o:mk(b,others(pool,b)),a:b,af:`${a} (${am}) ↔ ${b} (${bm})`,sa:`${a}, ${b}`}})},
+days(){const qs=[];for(const[list,k]of[[DAYS,5],[MONTHS,5]])for(let n=0;n<k;n++){const i=Math.random()*list.length|0,ws=list.map(x=>x.w),N=list.length;if(Math.random()<.5){const a=list[i],b=list[(i+1)%N],c=list[(i+2)%N];qs.push({p:`<p class="sent">${a.w}, ${b.w}, <span class="blank">______</span></p><p class="q">What comes next?</p>`,s:`${a.w}, ${b.w}, what comes next?`,o:mk(c.w,others(ws,c.w)),a:c.w,af:c.m!==c.w?`${c.w} = ${c.m}`:c.w,sa:c.w})}else{const a=list[i],b=list[(i+N-1)%N];qs.push({p:`<p class="q">What comes before</p><div class="word">${a.w}</div>${a.m!==a.w?`<p class="bm">${a.m}</p>`:''}`,s:`What comes before ${a.w}?`,o:mk(b.w,others(ws,b.w)),a:b.w,af:b.m!==b.w?`${b.w} = ${b.m}`:b.w,sa:`${b.w}, ${a.w}`})}}return qs},
+rhyme(){return pick(RHYME,10).map(r=>{const[a,b]=Math.random()<.5?r:[r[1],r[0]];const ds=pick(RHYME.filter(y=>y!==r),3).map(y=>rnd(y));return{p:`<p class="q">Which word rhymes with</p><div class="word">${a}</div>`,s:`Which word rhymes with ${a}?`,o:mk(b,ds),a:b,af:`${a} – ${b}`,sa:`${a}, ${b}`}})},
+plural(){return pick(PLURAL,10).map(x=>({p:`<div class="big">${x.e}${x.e}</div><p class="q">one ${x.s} → two <span class="blank">____</span></p>`,s:`One ${x.s}. Two…`,o:mk(x.p,x.d),a:x.p,af:`one ${x.s} → two ${x.p}`,sa:`one ${x.s}, two ${x.p}`}))},
+sentence(){return pick(SENTENCES,10).map(([t,m])=>({type:'build',pieces:t.split(' '),target:t,j:' ',p:`<p class="q">Build the sentence</p><p class="bm">${m}</p>`,af:t,sa:t}))},
+past(){return pick(PAST,10).map(x=>{const full=x.s.replace('___',x.p);return{p:`<p class="sent">${x.s.replace('___','<span class="blank">_____</span>')}</p><p class="bm">(${x.b})</p>`,s:"",o:mk(x.p,x.d),a:x.p,af:`${x.b} → ${x.p}`,sa:full}})},
+grammar(){return pick(GRAMMAR,10).map(([s,o,a,tip])=>({p:`<p class="sent">${s.replace('___','<span class="blank">_____</span>')}</p>`,s:"",o:o.map(v=>({h:v,v})),a,af:tip,sa:s.replace('___',a).replace(/\s*\(.*\)/,'')}))},
+reading(){const qs=[];for(const st of pick(STORIES,3))for(const[q,a,d]of st.q)qs.push({p:`<div class="story"><h3>${st.t}</h3><p>${st.x}</p></div><p class="q">${q}</p>`,s:q,o:mk(a,d.split(',')),a,af:"Betul! Jawapan ada dalam cerita.",sa:a});return qs.slice(0,10)}
+};
+const GAMES=[
+["abc","Alphabet Hunt","Kenal huruf A hingga Z","🔤",1,"#ffcf33"],
+["phonics","First Sound","Bunyi huruf pertama","🅰️",1,"#7fd6ff"],
+["colours","Colour Splash","Nama warna","🎨",1,"#ff9eb5"],
+["numbers","Count 1–20","Kira dan nombor","🔢",1,"#a6e3a1"],
+["animals","Animal Zoo","Nama haiwan","🦁",1,"#ffb86b"],
+["food","Yummy Food","Buah dan makanan","🍉",1,"#ffd8a8"],
+["body","My Body","Anggota badan","👃",1,"#c9b6ff"],
+["shapes","Shape Party","Bentuk","🔺",1,"#9ee7d6"],
+["memory","Memory Match","Padankan gambar dan perkataan","🃏",1,"#ffe066"],
+["actions","Action Words","Kata kerja perbuatan","🏃",1,"#b5e48c"],
+["missing","Missing Letter","Cari huruf yang hilang","🔍",2,"#8ecbff"],
+["scramble","Word Scramble","Susun huruf jadi perkataan","🔠",2,"#ffadad"],
+["opposites","Opposites","Lawan perkataan","↔️",2,"#caffbf"],
+["days","Days & Months","Hari dan bulan","📅",2,"#ffd6a5"],
+["rhyme","Rhyme Time","Perkataan berima","🎵",2,"#bdb2ff"],
+["plural","One or Many","Kata nama jamak","🐑",3,"#a0c4ff"],
+["sentence","Sentence Builder","Susun ayat","🧱",3,"#fdffb6"],
+["past","Yesterday","Kata kerja masa lampau","⏪",3,"#ffc6ff"],
+["grammar","Grammar Fix","am/is/are, a/an, in/on/under","✏️",3,"#9bf6ff"],
+["reading","Story Time","Baca cerita dan jawab","📚",3,"#ffcfd2"]
+].map(([id,t,m,e,lv,c])=>({id,t,m,e,lv,c}));
+const AGE={1:"5–6 tahun",2:"7–8 tahun",3:"9–11 tahun"};
+
+/* ---------- sound ---------- */
+let sound=true,voices=[],ac;
+const loadV=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){}};
+if('speechSynthesis'in window){loadV();speechSynthesis.onvoiceschanged=loadV}
+function say(t){if(!sound||!t||!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.85;const v=voices.find(v=>/en-GB/i.test(v.lang))||voices[0];if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function beep(ok){if(!sound)return;try{ac=ac||new AudioContext();const t=ac.currentTime;(ok?[523,659,784]:[247,196]).forEach((f,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=ok?'triangle':'square';o.frequency.value=f;const s=t+i*.09;g.gain.setValueAtTime(.0001,s);g.gain.exponentialRampToValueAtTime(ok?.18:.06,s+.02);g.gain.exponentialRampToValueAtTime(.0001,s+.2);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+.22)})}catch(e){}}
+
+/* ---------- progress ---------- */
+let best={};try{best=JSON.parse(localStorage.getItem('jbe-stars')||'{}')||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('jbe-stars',JSON.stringify(best))}catch(e){}};
+const stars=n=>'★'.repeat(n)+'☆'.repeat(3-n);
+
+/* ---------- home ---------- */
+let filter='all';
+function home(){
+  document.body.classList.remove('playing');cur=null;
+  try{speechSynthesis.cancel()}catch(e){}
+  $('grid').innerHTML=GAMES.filter(g=>filter==='all'||g.lv==filter).map(g=>`<button class="tile" data-g="${g.id}" style="background:${g.c}"><span class="em" aria-hidden="true">${g.e}</span><h3>${GAMES.indexOf(g)+1}. ${g.t}</h3><p>${g.m}</p><span class="meta"><span class="age">${AGE[g.lv]}</span><span class="st" aria-label="${best[g.id]||0} bintang">${stars(best[g.id]||0)}</span></span></button>`).join('');
+  $('total').textContent=`★ ${Object.values(best).reduce((a,b)=>a+b,0)} / 60`;
+  snap();
+}
+$('grid').onclick=e=>{const b=e.target.closest('[data-g]');if(b)start(b.dataset.g)};
+$('filters').onclick=e=>{const b=e.target.closest('[data-f]');if(!b)return;filter=b.dataset.f;for(const x of $('filters').children)x.setAttribute('aria-pressed',x===b);home()};
+$('snd').onclick=()=>{sound=!sound;$('snd').textContent=sound?'🔊 Bunyi: ON':'🔇 Bunyi: OFF';$('snd').setAttribute('aria-pressed',sound);if(!sound)try{speechSynthesis.cancel()}catch(e){}};
+$('back').onclick=home;
+
+/* ---------- engine ---------- */
+let cur=null,Q=[],qi=0,score=0,first=true,lock=false,B=null,timer;
+const PRAISE=["Great job!","Well done!","Excellent!","Super!","Awesome!","Fantastic!"];
+const stage=$('stage');
+function start(id){
+  cur=GAMES.find(g=>g.id===id);if(!cur)return home();
+  document.body.classList.add('playing');scrollTo(0,0);
+  $('gt').textContent=cur.e+' '+cur.t;score=0;qi=0;clearTimeout(timer);
+  if(id==='memory')return memory();
+  Q=G[id]();next();snap();
+}
+function bar(){$('sc').textContent='★ '+score;$('pg').style.width=(qi/Q.length*100)+'%'}
+function next(){
+  if(qi>=Q.length)return finish(score>=Q.length*.9?3:score>=Q.length*.7?2:1,`${score} / ${Q.length} betul pada cubaan pertama`);
+  const q=Q[qi];first=true;lock=false;bar();
+  let body;
+  if(q.type==='build'){
+    let pool=q.pieces.map((_,i)=>i);do pool=shuffle(pool);while(pool.length>1&&pool.map(i=>q.pieces[i]).join(q.j)===q.target);
+    B={pool,ans:[]};
+    body=`<div class="slots" id="slots"></div><div class="pool" id="pool"></div><div class="row"><button class="small" id="clr">↺ Padam</button></div>`;
+  }else body=`<div class="opts ${q.cls||''}">${q.o.map((o,i)=>`<button class="opt" data-i="${i}">${o.h}</button>`).join('')}</div>`;
+  stage.innerHTML=`<div class="prompt">${q.p}</div>${q.s?'<button class="say" id="sayb">🔊 Dengar lagi</button>':''}${body}<div class="fb" id="fb" aria-live="polite"></div>`;
+  if(q.type==='build')drawBuild();
+  say(q.s);
+}
+function good(){
+  const q=Q[qi];lock=true;if(first)score++;bar();beep(true);
+  const fb=$('fb');fb.className='fb good';fb.textContent=`${rnd(PRAISE)} ${q.af||''}`;
+  setTimeout(()=>say(q.sa),350);
+  timer=setTimeout(()=>{qi++;next()},q.type==='build'?2200:1900);
+}
+function bad(){first=false;beep(false);const fb=$('fb');fb.className='fb bad';fb.textContent='Cuba lagi! Try again!'}
+function drawBuild(){
+  const q=Q[qi];
+  $('slots').innerHTML=B.ans.map((i,k)=>`<button class="chip" data-a="${k}">${q.pieces[i]}</button>`).join('');
+  $('pool').innerHTML=B.pool.map((i,k)=>`<button class="chip" data-p="${k}">${q.pieces[i]}</button>`).join('');
+}
+stage.onclick=e=>{
+  if(!cur||cur.id==='memory'||lock)return;
+  const q=Q[qi];
+  if(e.target.closest('#sayb'))return say(q.s);
+  const o=e.target.closest('.opt');
+  if(o&&!o.disabled){const v=q.o[o.dataset.i].v;if(v===q.a){o.classList.add('ok');stage.querySelectorAll('.opt').forEach(b=>b.disabled=true);good()}else{o.classList.add('no');o.disabled=true;bad()}return}
+  if(e.target.closest('#clr')){B.pool.push(...B.ans);B.ans=[];$('slots').className='slots';return drawBuild()}
+  const p=e.target.closest('[data-p]'),a=e.target.closest('[data-a]');
+  if(p){B.ans.push(...B.pool.splice(+p.dataset.p,1));}
+  else if(a){B.pool.push(...B.ans.splice(+a.dataset.a,1));}
+  else return;
+  $('slots').className='slots';drawBuild();
+  if(!B.pool.length){
+    if(B.ans.map(i=>q.pieces[i]).join(q.j)===q.target){$('slots').className='slots ok';good()}
+    else{void $('slots').offsetWidth;$('slots').className='slots no';bad()}
+  }
+};
+function memory(){
+  const items=pick([...ANIMALS,...FOOD],6);let moves=0,open=[],got=0;
+  const cards=shuffle(items.flatMap((x,k)=>[{k,h:x.e,em:1,w:x.w},{k,h:x.w,em:0,w:x.w}]));
+  Q=items;qi=0;bar();$('sc').textContent='Langkah: 0';
+  stage.innerHTML=`<p class="q">Padankan gambar dengan perkataan</p><p class="bm">Match the picture to the word</p><div class="mem" id="mem" style="margin-top:12px">${cards.map((c,i)=>`<button class="card back" data-c="${i}" aria-label="Kad tertutup"></button>`).join('')}</div><div class="fb" id="fb" aria-live="polite"></div>`;
+  const show=(b,c)=>{b.className='card up'+(c.em?' em':'');b.textContent=c.h;b.setAttribute('aria-label',c.h)};
+  const hide=b=>{b.className='card back';b.textContent='';b.setAttribute('aria-label','Kad tertutup')};
+  $('mem').onclick=e=>{
+    const b=e.target.closest('[data-c]');if(!b||open.length>1||!b.classList.contains('back'))return;
+    const c=cards[b.dataset.c];show(b,c);open.push([b,c]);
+    if(!c.em)say(c.w);
+    if(open.length<2)return;
+    moves++;$('sc').textContent='Langkah: '+moves;
+    const[[b1,c1],[b2,c2]]=open;
+    if(c1.k===c2.k){b1.className='card got'+(c1.em?' em':'');b2.className='card got'+(c2.em?' em':'');got++;qi=got;bar();$('sc').textContent='Langkah: '+moves;beep(true);$('fb').className='fb good';$('fb').textContent=`${rnd(PRAISE)} ${c1.w}`;say(c1.w);open=[];
+      if(got===6)timer=setTimeout(()=>finish(moves<=9?3:moves<=13?2:1,`Selesai dalam ${moves} langkah`),1200)}
+    else{timer=setTimeout(()=>{hide(b1);hide(b2);open=[]},900)}
+  };
+}
+function finish(n,msg){
+  $('pg').style.width='100%';
+  if(n>(best[cur.id]||0)){best[cur.id]=n;save()}
+  stage.innerHTML=`<div class="end"><div class="stars">${[0,1,2].map(i=>`<span class="${i<n?'':'off'}">★</span>`).join('')}</div><h3>${n===3?'Excellent!':n===2?'Well done!':'Good try!'}</h3><p class="q">${msg}</p><p class="bm">Bintang terbaik: ${stars(best[cur.id])}</p><div class="row"><button class="go" id="again">Main lagi</button><button class="alt" id="menu">Pilih game lain</button></div></div>`;
+  beep(true);say(n===3?'Excellent!':n===2?'Well done!':'Good try!');
+  $('again').onclick=()=>start(cur.id);$('menu').onclick=home;
+}
+function snap(){}
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({g:cur?.id||null,f:filter}));
+const boot=d=>{filter=d?.f||'all';for(const x of $('filters').children)x.setAttribute('aria-pressed',x.dataset.f===filter);home();if(d?.g)start(d.g)};
+hot?.ready?hot.ready(boot):boot(hot?.data??{});
+}
+</script>
+</body>
+</html>
